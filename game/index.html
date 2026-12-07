@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Hour Derby — 5-a-side street soccer</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14102a;
+    min-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #wrap {
+    width: min(960px, 100vw);
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    background: #2f9e44;
+  }
+  #help {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+    text-align: center;
+    margin: 10px 0 0;
+    line-height: 1.6;
+  }
+  #help b { color: #ffcf3f; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="664"></canvas>
+  <p id="help"><b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>Space</b> shoot &nbsp;·&nbsp; <b>X</b> or click to pass &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute<br>
+  You are Ember FC (amber). Two minutes, one derby — beat Cinder Rovers before the whistle.</p>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
